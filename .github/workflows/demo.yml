@@ -7,7 +7,7 @@ on:
 
 jobs:
   demo:
-    runs-on: setup version18
+    runs-on: ubuntu_latest
 
 steps:
   -name: Greetings 
