@@ -10,5 +10,5 @@ jobs:
     runs-on: ubuntu_latest
 
 steps:
-  -name: Greetings 
+  - name: Greetings 
   run: echo "Hello"
