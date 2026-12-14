@@ -1,14 +1,29 @@
-name: Hello 
+
+name: Selenium Java CI
 
 on:
   push:
-    branches:  [ main ]
+    branches: [ "main" ]
 
+  pull_request:
+    branches: [ "main" ]
+
+  workflow_dispatch:
 
 jobs:
-  demo:
-    runs-on: ubuntu_latest
+  test:
+    runs-on: ubuntu-latest
 
-steps:
-  - name: Greetings 
-    run: echo "Hello"
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: maven
+
+      - name: Run Selenium tests
+        run: mvn clean test
