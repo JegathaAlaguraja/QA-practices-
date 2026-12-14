@@ -1,0 +1,9 @@
+name: CI
+on
+  name
+  push
+jobs
+  test
+    runs:Node set up Node version 18
+    -run: npm test
+    
