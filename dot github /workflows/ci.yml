@@ -3,6 +3,6 @@ on
   push
 jobs
   test
-   -uses: setup-node version 18
+    -uses: setup-node version 18
     -run: npm test
     
